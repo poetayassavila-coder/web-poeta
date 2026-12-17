@@ -6,7 +6,7 @@ const movies = [
         year: "2026",
         genre: "Acción · Sci-Fi",
         quality: "1080p HD",
-        embedUrl: "https://drive.google.com/file/d/10RSVZ8PasOPw6cM4CuN8ETcFP-GymysF/preview",
+        embedUrl: "https://streamtape.com/e/jgj42v8J6xfzXW6/",
         // Usa la imagen PORTADA.jpg que subas a la carpeta (o un degradado de respaldo)
         coverBg: "url('PORTADA.jpg') center/cover no-repeat, linear-gradient(135deg, #0b2e1e 0%, #1c5938 50%, #0d1410 100%)",
         available: true
