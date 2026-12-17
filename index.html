@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinePoeta — Catálogo</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra de navegación superior -->
+    <nav class="navbar" id="navbar">
+        <a href="#inicio" class="logo">
+            <!-- Logo SVG personalizado de CinePoeta -->
+            <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="36" height="36" rx="8" fill="#E50914"/>
+                <path d="M11 10H25V26L18 21.5L11 26V10Z" fill="#141414"/>
+                <path d="M15.5 14L21.5 17.5L15.5 21V14Z" fill="#FFFFFF"/>
+            </svg>
+            <span class="logo-text">CINE<span>POETA</span></span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#inicio" class="active">Inicio</a></li>
+            <li><a href="#catalogo">Películas</a></li>
+        </ul>
+    </nav>
+
+    <!-- Banner principal tipo Netflix (Hero) -->
+    <header class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">Estreno Destacado</span>
+            <h1 class="hero-title">Avengers: Doomsday</h1>
+            <div class="hero-meta">
+                <span class="match">99% para ti</span>
+                <span>2026</span>
+                <span class="quality">1080p HD</span>
+                <span>Acción · Sci-Fi</span>
+            </div>
+            <p class="hero-description">
+                Una nueva amenaza a escala multiversal obliga a los héroes más poderosos a reunirse antes de que el destino de todas las realidades sea reescrito para siempre.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-play" id="open-hero-movie">
+                    <span>▶</span> Reproducir
+                </button>
+                <button class="btn btn-info" id="more-info-btn">
+                    <span>ℹ</span> Más información
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección del catálogo -->
+    <main class="catalog-section" id="catalogo">
+        <h2 class="section-title">Disponibles en CinePoeta</h2>
+        <div class="movie-grid" id="movie-grid">
+            <!-- Las tarjetas se generan automáticamente desde script.js -->
+        </div>
+    </main>
+
+    <!-- Modal del reproductor de video -->
+    <div class="modal" id="video-modal" aria-hidden="true">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <div>
+                    <h3 id="modal-title">Avengers: Doomsday</h3>
+                    <span id="modal-subtitle">Reproduciendo en CinePoeta</span>
+                </div>
+                <button class="close-btn" id="close-modal" title="Cerrar reproductor">✕</button>
+            </div>
+            <div class="video-wrapper">
+                <iframe 
+                    id="movie-frame"
+                    src="" 
+                    frameborder="0" 
+                    allow="autoplay; fullscreen"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p><strong>CinePoeta</strong> — Sala de proyección privada</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
