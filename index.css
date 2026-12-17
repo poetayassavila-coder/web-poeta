@@ -394,7 +394,7 @@ body {
 .video-wrapper {
     position: relative;
     width: 100%;
-    padding-bottom: 56.25%;
+    aspect-ratio: 16 / 9;
     background-color: #000;
 }
 
@@ -416,14 +416,49 @@ body {
 }
 
 /* Móviles */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .hero {
-        height: 70vh;
+        height: 75vh;
+        min-height: 460px;
+        align-items: flex-end;
+        padding-bottom: 50px;
     }
+
     .navbar {
-        gap: 20px;
+        gap: 16px;
+        padding: 14px 4%;
     }
+
     .logo-text {
-        font-size: 1.3rem;
+        font-size: 1.25rem;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 14px;
+    }
+
+    /* Reproductor a todo lo ancho en teléfono */
+    .modal {
+        padding: 0;
+    }
+
+    .modal-content {
+        width: 100%;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+    }
+
+    .modal-header {
+        padding: 12px 14px;
+    }
+
+    .modal-header h3 {
+        font-size: 1rem;
     }
 }
